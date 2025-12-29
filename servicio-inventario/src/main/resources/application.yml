@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: servicio-inventario
+server:
+  port: 8080
